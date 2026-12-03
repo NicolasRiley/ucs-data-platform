@@ -51,7 +51,38 @@ body {
     font-size: clamp(1.1rem, 2vw, 1.9rem);
 }
 
-/* Empty until the button owners add Tutorial / Go to Map; holds their space */
+/* Tutorial and Go To Map Button styling */
+.button-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    margin: 4rem 0;
+    width: 100%;
+}
+
+.nav-btn {
+    display: inline-block;
+    font-size: 3rem;
+    padding: 0.8rem 2.5rem;
+    border: 2px solid #555;
+    text-decoration: none;
+    color: #222;
+}
+
+.nav-btn.tutorial {
+    background: #d9d9d9;
+}
+
+.nav-btn.map {
+    background: #d1ebc8;
+    border-color: #4a7a3d;
+}
+
+.nav-btn.hover {
+    filter: brightness(0.95);
+}
+
 .home-actions {
     min-height: 192px;
     margin: 56px 0;
