@@ -53,7 +53,7 @@ body {
 
 /* Empty until the button owners add Tutorial / Go to Map; holds their space */
 .home-actions {
-    min-height: 96px;
+    min-height: 192px;
     margin: 56px 0;
 }
 
@@ -64,7 +64,38 @@ main h2 {
     font-weight: normal;
 }
 
+.examples {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 9%;
+    max-width: 1380px;
+    margin: 88px auto 56px;
+    padding: 0 7%;
+}
+
+.examples a {
+    display: block;
+    border: 2px solid #111;
+}
+
+.examples a:hover,
+.examples a:focus-visible {
+    outline: 4px solid #6BA35A;
+    outline-offset: 2px;
+}
+
+.examples img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 @media (max-width: 800px) {
+    .examples {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        max-width: 400px;
+    }
     .site-header {
         grid-template-columns: 1fr;
         justify-items: center;
