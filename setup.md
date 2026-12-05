@@ -17,15 +17,15 @@ So! Let's create a directory in the **public root** of your webserver using the 
 
     <img src=".attachments/xampp-download.png" width="40%" height="40%" alt="Downloading XAMPP">
 
-1. Drop the desired website folder inside the `htdocs` folder of the XAMPP folder (example: `caltierra`)
+1. Drop the desired website folder inside the `htdocs` folder of the XAMPP folder (example: `caltierra`) (macOS: `Applications/XAMPP/xampfiles/htdocs`)
 
     <img src=".attachments/xampp-folder.png" width="40%" height="40%" alt="XAMPP folder">
 
-1. Open the XAMPP control panel and start the **Apache** module; it will turn *green* when it's running
+1. Open the XAMPP control panel and start the **Apache** module; it will turn *green* when it's running (macOS: `Applications/XAMPP/xampfiles/manager-osx`)
 
     <img src=".attachments/xampp-control-panel.png" width="40%" height="40%" alt="XAMPP control panel">
 
-1. Ensure that your desired website folder lives inside the `htdocs` folder of `xampp`
+1. Ensure that your desired website folder lives inside the `htdocs` folder of `xampp` (macOS: `Applications/XAMPP/xamppfiles/htdocs`)
 
 1. Go to your browser and type `http://localhost/<desired-path>`
 
@@ -67,7 +67,7 @@ Note: You can access a database many different ways through many different clien
 
 1. Follow [this YouTube video](https://youtu.be/DFvBnsY15Bo) for installing PostgreSQL in XAMPP and integrating phpPgAdmin; alternatively, I've also outlined the steps below!
 1. Download [PostgreSQL](https://www.postgresql.org/download/)
-1. Create a `pgsql` folder inside `xampp`
+1. Create a `pgsql` folder inside `xampp` (macOS: `Applications/XAMPP/xamppfiles`)
 
     <img src=".attachments/pgsql-folder.png" width="40%" height="40%" alt="pgsql folder inside XAMPP"> 
 
@@ -101,7 +101,7 @@ Note: You can access a database many different ways through many different clien
 
     <img src=".attachments/stackbuilder-deselect.png" width="40%" height="40%" alt="Deselect Stack Builder at exit">
 
-1. Next, open `xampp` > `php` > `php` **Configuration settings** file:
+1. Next, open `xampp` > `php` > `php` **Configuration settings** file (macOS: `Applications/XAMPP/xamppfiles/etc/php.ini`):
 
     <img src=".attachments/xampp-php-config-settings.png" width="40%" height="40%" alt="XAMPP PHP configuration settings">
 
@@ -141,6 +141,9 @@ Note: You can access a database many different ways through many different clien
     $conf['servers'][0]['pg_dump_path'] = 'c:\\xampp\\pgsql\\#\\bin\\pg_dump.exe';
     $conf['servers'][0]['pg_dumpall_path'] = 'c:\\xampp\\pgsql\\#\\bin\\pg_dumpall.exe';
         // Note: Replace # with the version number that you named your PostgreSQL folder
+		// macOS paths:
+    	// /Applications/XAMPP/xamppfiles/pgsql/#/bin/pg_dump.exe
+    	// /Applications/XAMPP/xamppfiles/pgsql/#/bin/pg_dumpall.exe
     ```
 
     ```php
