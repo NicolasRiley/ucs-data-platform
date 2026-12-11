@@ -32,6 +32,19 @@
 
             var backgroundLayer = L.tileLayer('http://tile.openstreetmap.org/{z}/{x}/{y}.png')
             mymap.addLayer(backgroundLayer);
+
+            var lyrCommunities;
+            loadCommunities();
+
+            function loadCommunities(){
+                $.ajax({url:'load_communities.php', success:function(response){
+                    lyrCommunities = L.geoJSON(JSON.parse(response), {onEachFeature:processCommunities}).addTo(mymap);
+                }})
+            }
+
+            function processCommunities(json, lyr){
+                var att = json.properties;
+            }
         </script>
     </body>
 </html>

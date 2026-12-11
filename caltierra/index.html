@@ -27,43 +27,16 @@
             <!-- Each example opens the map with that layer on (Figma deep links).
                  Images are Figma mockups: swap for real map screenshots once layers render. -->
             <section class="examples">
-                <a href="map.html">
+                <a href="map.html?layers=crop">
                     <img src="img/example-crop.png" alt="Example map: crop coverage around Fresno">
                 </a>
-                <a href="map.html">
+                <a href="map.html?layers=et">
                     <img src="img/example-water.png" alt="Example map: water use (evapotranspiration) around Fresno">
                 </a>
-                <a href="map.html">
+                <a href="map.html?layers=crop,et">
                     <img src="img/example-both.png" alt="Example map: crop coverage and water use together around Fresno">
                 </a>
             </section>
         </main>
-        </div>
-    <body>
-        <script>
-            var mymap;
-            var backgroundLayer;
-            var lyrCommunities;
-
-            $(document).ready(function(){
-                mymap = L.map('mapdiv');
-                mymap.setView([36.8, -119.4], 6);
-                backgroundLayer = L.tileLayer('http://tile.openstreetmap.org/{z}/{x}/{y}.png')
-                mymap.addLayer(backgroundLayer);
-
-                loadCommunities();
-            })
-
-            function loadCommunities(){
-                $.ajax({url:'load_communities.php', success:function(response){
-                    lyrCommunities = L.geoJSON(JSON.parse(response), {onEachFeature:processCommunities}).addTo(mymap);
-                }})
-            }
-
-            function processCommunities(json, lyr){
-                var att = json.properties;
-            }
-
-        </script>
     </body>
 </html>

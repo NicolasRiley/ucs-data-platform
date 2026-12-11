@@ -1,6 +1,7 @@
 :root {
     --header-background-color: #D1EBC8;
-    --header-background-height: 130px;
+    /* Scales with window width and height; 130px at full screen */
+    --header-background-height: clamp(70px, min(10vw, 16vh), 130px);
     --header-top-padding: 0px;
     --header-bottom-padding: 16px;
 }
@@ -28,10 +29,10 @@ body {
     height: 100%;
 }
 
-/* Logos and title shrink with the window so the 3-column row
-   (logos | title | mirror space) still fits and centers above 800px */
+/* Logos and title are sized off the header height so proportions hold, and the
+   3-column row (logos | title | mirror space) still fits above 800px */
 .logos img {
-    height: clamp(60px, 7vw, 100px);
+    height: calc(var(--header-background-height) * 0.77);
     width: auto;
 }
 
@@ -46,7 +47,7 @@ body {
 .site-header h1 {
     margin: 0;
     font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(3rem, 5.5vw, 5rem);
+    font-size: calc(var(--header-background-height) * 0.615);
     font-weight: normal;
 }
 
