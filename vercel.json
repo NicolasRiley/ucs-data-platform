@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "fmmp": {
+      "root": "data/FMMP",
+      "runtime": "python"
+    },
+    "openet": {
+      "root": "data/OpenET",
+      "runtime": "python"
+    }
+  },
+  "rewrites": []
+}
