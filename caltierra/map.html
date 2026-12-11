@@ -16,7 +16,7 @@
                 <img class="ucs-logo" src="img/ucs_logo.webp" alt="Union of Concerned Scientists">
                 <img src="img/hmc_logo.webp" alt="Harvey Mudd College">
             </div>
-            <h1>CalTIERRA</h1>
+            <a href="index.html" class="no-style-link"><h1>CalTIERRA</h1></a>
         </header>
         <main>
             <div class="row g-0">
@@ -27,14 +27,18 @@
             </div>
         </main>
         <script>
-            var mymap = L.map('mapdiv')
-            mymap.setView([36.8, -119.4], 6);
-
-            var backgroundLayer = L.tileLayer('http://tile.openstreetmap.org/{z}/{x}/{y}.png')
-            mymap.addLayer(backgroundLayer);
-
+            var mymap;
+            var backgroundLayer;
             var lyrCommunities;
-            loadCommunities();
+
+            $(document).ready(function(){
+                mymap = L.map('mapdiv');
+                mymap.setView([36.8, -119.4], 6);
+                backgroundLayer = L.tileLayer('http://tile.openstreetmap.org/{z}/{x}/{y}.png')
+                mymap.addLayer(backgroundLayer);
+
+                loadCommunities();
+            })
 
             function loadCommunities(){
                 $.ajax({url:'load_communities.php', success:function(response){
@@ -45,6 +49,7 @@
             function processCommunities(json, lyr){
                 var att = json.properties;
             }
+
         </script>
     </body>
 </html>

@@ -185,3 +185,8 @@ main h2 {
         max-height: 34vh;
     }
 }
+
+.no-style-link {
+  text-decoration: none;
+  color: inherit;
+}
